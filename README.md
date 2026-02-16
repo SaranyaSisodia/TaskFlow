@@ -6,7 +6,8 @@ A fully functional **Task Board** app with static login, drag & drop, filtering,
 
 ## 🚀 Live Demo
 
-> **URL:** [Your GitHub Pages link here after deployment]
+> **URL:** https://saranyasisodia.github.io/TaskFlow/  
+> **Repo:** https://github.com/SaranyaSisodia/TaskFlow  
 > **Credentials:** `intern@demo.com` / `intern123`
 
 ---
@@ -113,11 +114,17 @@ python3 -m http.server 8080
 
 ## 🌐 Deployment (GitHub Pages)
 
-1. Push this repo to GitHub (public repository)
-2. Go to **Settings → Pages**
-3. Source: **Deploy from a branch** → Branch: `main` → Folder: `/ (root)`
-4. Save — live in ~2 minutes at:
-   `https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/`
+This project is deployed at: **https://saranyasisodia.github.io/TaskFlow/**
+
+To redeploy or update:
+1. Make your changes to `index.html` or `README.md`
+2. Run in terminal:
+   ```bash
+   git add .
+   git commit -m "Update: describe your changes"
+   git push
+   ```
+3. GitHub Pages auto-rebuilds within 1-2 minutes
 
 ---
 
@@ -167,6 +174,9 @@ Every mutation calls `saveTasks()` or `saveLog()` which writes to `localStorage`
 
 ---
 
-## 👤 Saranya Sisodia
+## 👤 Author
+
+**Saranya Sisodia**  
+GitHub: [@SaranyaSisodia](https://github.com/SaranyaSisodia)
 
 Submitted for the **Hintro Frontend Internship Assignment**
